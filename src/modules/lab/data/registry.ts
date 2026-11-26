@@ -91,6 +91,17 @@ export const LAB_ITEMS: LabItem[] = [
 		year: '2026',
 		status: 'LIVE',
 	},
+	{
+		id: 'algo-forge',
+		title: 'Algo Forge',
+		category: 'workbench',
+		subtitle:
+			'An interactive, zero-dependency Computer Science studio visualizing 32 essential algorithms across 6 domains with tactile 3D mechanical controls, Web Audio synthesis, and live Python & Go code inspection.',
+		appUrl: 'https://jingerlab.github.io/algo_forge',
+		tags: ['Algorithms', 'Web Audio', 'Zero-Dep'],
+		year: '2026',
+		status: 'LIVE',
+	},
 
 	// ========================
 	// 2. PUBLISHED PAPERS
